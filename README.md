@@ -1,3 +1,49 @@
+# Java Collections Practice
+
+This repository contains Java solutions for the 20 questions in Java_Collections_Practice.pdf.
+
+## Folder Structure
+
+- arraylist/
+- hashset/
+- hashmap/
+- stack/
+
+## Notes
+
+- Each problem is a standalone Java class.
+- Every file includes a small `main()` test using the sample from the PDF.
+- Time and space complexity are the expected textbook solutions for each problem.
+
+## Problems Implemented
+
+1. Remove Consecutive Duplicates - arraylist/RemoveConsecutiveDuplicates.java
+2. Rotate ArrayList by K Positions - arraylist/RotateArrayListByKPositions.java
+3. Leaders in an Array - arraylist/LeadersInArray.java
+4. Move Zeros to End - arraylist/MoveZerosToEnd.java
+5. Find Pair With Target Sum - arraylist/FindPairWithTargetSum.java
+6. Longest Consecutive Sequence - hashset/LongestConsecutiveSequence.java
+7. Find First Repeated Element - hashset/FirstRepeatedElement.java
+8. Happy Number - hashset/HappyNumber.java
+9. Common Unique Elements - hashset/CommonUniqueElements.java
+10. Missing Positive Integer - hashset/MissingPositiveInteger.java
+11. Two Sum - hashmap/TwoSum.java
+12. Group Anagrams - hashmap/GroupAnagrams.java
+13. Character Frequency Sort - hashmap/CharacterFrequencySort.java
+14. Top K Frequent Elements - hashmap/TopKFrequentElements.java
+15. Find Duplicate File Names - hashmap/FindDuplicateFileNames.java
+16. Valid Parentheses - stack/ValidParentheses.java
+17. Next Greater Element - stack/NextGreaterElement.java
+18. Remove Adjacent Duplicates - stack/RemoveAdjacentDuplicates.java
+19. Decode String - stack/DecodeString.java
+20. Stock Span Problem - stack/StockSpanProblem.java
+
+## Push Checklist
+
+1. Run and verify each file.
+2. Commit with a message like: `Add Java Collections Practice solutions`.
+3. Push to your existing GitHub repository before review.
+<<<<<<< HEAD
 I’m checking the current Java files in the workspace and the shape of the existing solutions first, then I’ll map that against the PDF questions so I can fill in the missing answers cleanly.
 
 Read [](file:///d%3A/DSA-solution)
@@ -237,3 +283,50 @@ To push this to your GitHub repo, run:
 If you want, I can next reorganize or remove the older root-level files so the repository contains only the PDF-aligned solutions.
 
 Made changes.
+=======
+# Java Collections Practice
+
+This repository contains Java solutions for the 20 questions in Java_Collections_Practice.pdf.
+
+## Folder Structure
+
+- arraylist/
+- hashset/
+- hashmap/
+- stack/
+
+## Notes
+
+- Each problem is a standalone Java class.
+- Every file includes a small `main()` test using the sample from the PDF.
+- Time and space complexity are the expected textbook solutions for each problem.
+
+## Problems Implemented
+
+1. Remove Consecutive Duplicates - arraylist/RemoveConsecutiveDuplicates.java
+2. Rotate ArrayList by K Positions - arraylist/RotateArrayListByKPositions.java
+3. Leaders in an Array - arraylist/LeadersInArray.java
+4. Move Zeros to End - arraylist/MoveZerosToEnd.java
+5. Find Pair With Target Sum - arraylist/FindPairWithTargetSum.java
+6. Longest Consecutive Sequence - hashset/LongestConsecutiveSequence.java
+7. Find First Repeated Element - hashset/FirstRepeatedElement.java
+8. Happy Number - hashset/HappyNumber.java
+9. Common Unique Elements - hashset/CommonUniqueElements.java
+10. Missing Positive Integer - hashset/MissingPositiveInteger.java
+11. Two Sum - hashmap/TwoSum.java
+12. Group Anagrams - hashmap/GroupAnagrams.java
+13. Character Frequency Sort - hashmap/CharacterFrequencySort.java
+14. Top K Frequent Elements - hashmap/TopKFrequentElements.java
+15. Find Duplicate File Names - hashmap/FindDuplicateFileNames.java
+16. Valid Parentheses - stack/ValidParentheses.java
+17. Next Greater Element - stack/NextGreaterElement.java
+18. Remove Adjacent Duplicates - stack/RemoveAdjacentDuplicates.java
+19. Decode String - stack/DecodeString.java
+20. Stock Span Problem - stack/StockSpanProblem.java
+
+## Push Checklist
+
+1. Run and verify each file.
+2. Commit with a message like: `Add Java Collections Practice solutions`.
+3. Push to your existing GitHub repository before review.
+>>>>>>> f63c136 (Add Java Collections Practice solutions)
